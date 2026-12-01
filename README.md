@@ -34,7 +34,7 @@
 > invers-gmbh/terraform-provider-pvescheduler
 > xqtc161/kirikae
 > 
-> commits 321  issues 3  pull requests 13  repos 7 contrib 4
+> commits 321  issues 4  pull requests 14  repos 7 contrib 4
 > ```
 > 
 > ![](./cat-kitten.gif)
