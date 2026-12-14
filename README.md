@@ -20,21 +20,21 @@
 > 
 > 47 followers 7 stars
 > 
-> Zig          ██████▉        57.2%
-> Go           ██▊            23.4%
-> Nix          ██▏            17.9%
+> Zig          ██████▊        56.0%
+> Go           ██▊            22.9%
+> Nix          ██▏            18.1%
+> Rust         ▎               1.6%
 > CSS          ▏               0.6%
 > Just         ▏               0.6%
-> Shell                        0.1%
 > 
 > 
 > recent activity
 > 
+> xqtc161/tsunagi
 > NixOS/nixpkgs
 > invers-gmbh/terraform-provider-pvescheduler
-> xqtc161/kirikae
 > 
-> commits 323  issues 4  pull requests 15  repos 7 contrib 4
+> commits 329  issues 4  pull requests 15  repos 8 contrib 4
 > ```
 > 
 > ![](./cat-kitten.gif)
