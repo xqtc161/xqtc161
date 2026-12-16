@@ -20,10 +20,10 @@
 > 
 > 47 followers 7 stars
 > 
-> Zig          ██████▊        56.0%
-> Go           ██▊            22.9%
-> Nix          ██▏            18.1%
-> Rust         ▎               1.6%
+> Zig          ██████▋        55.1%
+> Go           ██▊            22.5%
+> Nix          ██▎            18.5%
+> Rust         ▎               2.5%
 > CSS          ▏               0.6%
 > Just         ▏               0.6%
 > 
@@ -34,7 +34,7 @@
 > NixOS/nixpkgs
 > invers-gmbh/terraform-provider-pvescheduler
 > 
-> commits 329  issues 4  pull requests 15  repos 8 contrib 4
+> commits 334  issues 4  pull requests 15  repos 8 contrib 4
 > ```
 > 
 > ![](./cat-kitten.gif)
