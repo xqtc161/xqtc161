@@ -34,7 +34,7 @@
 > NixOS/nixpkgs
 > invers-gmbh/terraform-provider-pvescheduler
 > 
-> commits 335  issues 4  pull requests 15  repos 8 contrib 4
+> commits 321  issues 4  pull requests 15  repos 8 contrib 4
 > ```
 > 
 > ![](./cat-kitten.gif)
